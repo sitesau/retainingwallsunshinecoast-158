@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1024,
+  "structure": "umbrella",
+  "slug": "retainingwallsunshinecoast-158",
+  "project": "retaining-walls-sunshine-coast-local-options-compared-9d8843298",
+  "parent_t1_ref": "retainingwallsunshinecoast-012",
+  "node_role": "buffer",
+  "money_target": "retainingwallsunshinecoast.au",
+  "primary_kw": "retaining walls sunshine coast local options compared",
+  "intended_url": "https://sitesau.github.io/retainingwallsunshinecoast-158/",
+  "tier": "T2",
+  "writeback_nonce": "843f36d957c53774",
+  "links": [
+    {
+      "target_url": "https://sites-e470-1.web.app/retaining-walls-sunshine-coast-012/",
+      "anchor": "Retaining Walls Sunshine Coast: 2026 Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
